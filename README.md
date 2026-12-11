@@ -20,7 +20,7 @@ Overall, this course strengthened my technical knowledge, analytical thinking, a
 During this course, I used Generative AI as a supporting learning tool while completing the machine learning projects. I primarily used AI to better understand difficult concepts, clarify programming errors, and explore different approaches to solving technical problems. For example, when working with Python libraries and machine learning algorithms, AI helped me understand error messages, review code structure, and identify possible solutions. I also used it to clarify concepts related to model evaluation, feature scaling, neural networks, and natural language processing. However, I reviewed the suggestions, executed the code, and checked the results to improve my understanding of the concepts. Using Generative AI helped make my learning process more efficient while reinforcing the importance of critical thinking, independent verification, and responsible AI usage
 
 # Link to the Project Notebooks
-https://drive.google.com/drive/folders/1FhK9Gd-i8I9Ez9aCTaIOuWlJfGAvmDJ4?usp=sharing
+https://drive.google.com/drive/folders/1sONYGdFniKBonI-EpS87q3FwYU9Ojfe1?usp=drive_link
 
 
 
